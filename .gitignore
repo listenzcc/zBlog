@@ -1,0 +1,23 @@
+# sublime text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+sftp-config.json
+
+# jekyll
+_drafts/
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# sublime project file
+*.sublime-project
+
+# rubygems
+.bundle/
+vendor/
+
+# custom
+*.bat

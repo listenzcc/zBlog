@@ -1,0 +1,30 @@
+# TODO: 改成你自己的信息
+title:               liste's blog          # 站点标题
+url:                 https://yourname.github.io   # 如果仓库叫 <用户名>.github.io，这里就填 https://<用户名>.github.io
+baseurl:             ""
+
+markdown:            kramdown
+highlighter:         rouge
+
+exclude:             ['*.sublime-*', 'README.md', 'LICENSE', 'Gemfile', 'Gemfile.lock', 'vendor/bundle']
+
+permalink:           pretty
+paginate:            5
+paginate_path:       /blog/:num
+
+blog:
+  truncated_preview: false
+
+sass:
+  sass_dir:          _sass
+  style:             :compressed
+
+author:
+  name:              liste                 # TODO: 改成你的名字
+  url:               https://github.com/yourname   # TODO: 改成你的 GitHub 主页
+  email:                                   # TODO: 可选，填邮箱
+
+plugins:
+  - jekyll-coffeescript
+  - jekyll-paginate
+  - jekyll-gist

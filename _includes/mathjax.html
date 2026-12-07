@@ -1,0 +1,21 @@
+{% comment %}
+  数学公式支持（MathJax 3）。
+  用法：在文章 front matter 里加 `math: true`，即启用公式渲染。
+  行内公式：$E = mc^2$  或  \(E = mc^2\)
+  块级公式：$$...$$  或  \[...\]
+{% endcomment %}
+{% if page.math %}
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+{% endif %}
