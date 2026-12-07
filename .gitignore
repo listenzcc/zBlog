@@ -21,3 +21,5 @@ vendor/
 
 # custom
 *.bat
+
+Gemfile.lock
