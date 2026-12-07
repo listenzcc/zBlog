@@ -1,7 +1,7 @@
 # TODO: 改成你自己的信息
-title:               liste's blog          # 站点标题
-url:                 https://yourname.github.io   # 如果仓库叫 <用户名>.github.io，这里就填 https://<用户名>.github.io
-baseurl:             ""
+title:               listenzcc's blog          # 站点标题
+url:                 https://listenzcc.github.io   # 如果仓库叫 <用户名>.github.io，这里就填 https://<用户名>.github.io
+baseurl:             "zBlog"
 
 markdown:            kramdown
 highlighter:         rouge
@@ -20,8 +20,8 @@ sass:
   style:             :compressed
 
 author:
-  name:              liste                 # TODO: 改成你的名字
-  url:               https://github.com/yourname   # TODO: 改成你的 GitHub 主页
+  name:              listenzcc                 # TODO: 改成你的名字
+  url:               https://github.com/listenzcc # TODO: 改成你的 GitHub 主页
   email:                                   # TODO: 可选，填邮箱
 
 plugins:
