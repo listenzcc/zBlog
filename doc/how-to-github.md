@@ -47,11 +47,11 @@ git push -u origin main
 **`_config.yml`**（搜 `TODO` 即可找到）：
 
 ```yaml
-title:  站点标题
-url:    https://<用户名>.github.io    # 必须改成真实地址，否则 atom.xml、绝对链接全错
+title: 站点标题
+url: https://<用户名>.github.io # 必须改成真实地址，否则 atom.xml、绝对链接全错
 author:
   name: 你的名字
-  url:  https://github.com/<用户名>  # 页脚 GitHub 图标的链接
+  url: https://github.com/<用户名> # 页脚 GitHub 图标的链接
   email: 可选
 ```
 
@@ -75,7 +75,7 @@ blog/_posts/2026-12-07-my-first-post.md
 ---
 layout: post
 title: 文章标题
-math: true          # 只有需要数学公式时才加这一行
+math: true # 只有需要数学公式时才加这一行
 ---
 
 正文……
@@ -118,6 +118,14 @@ math: true          # 只有需要数学公式时才加这一行
 cd D:/Blog
 JEKYLL_NO_BUNDLER_REQUIRE=true /c/tools/ruby33/bin/ruby.exe \
   /c/Users/liste/.local/share/gem/ruby/3.3.0/gems/jekyll-4.4.1/exe/jekyll serve
+```
+
+以下命令都可能遇到问题，但大致思路是用 bundle 把 jekyll 装上，再用 jekyll 调试工程。
+
+```bash
+bundle install
+bundle update jekyll
+bundle exec jekyll serve
 ```
 
 然后浏览器打开 `http://localhost:4000`，改动保存后自动刷新（`Ctrl+C` 停止）。
