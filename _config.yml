@@ -1,7 +1,7 @@
 # TODO: 改成你自己的信息
 title:               listenzcc's blog          # 站点标题
 url:                 https://listenzcc.github.io   # 如果仓库叫 <用户名>.github.io，这里就填 https://<用户名>.github.io
-baseurl:             ""
+baseurl:             "/zBlog"
 
 markdown:            kramdown
 highlighter:         rouge
